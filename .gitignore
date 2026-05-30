@@ -46,3 +46,4 @@ next-env.d.ts
 
 # 머신별 설정
 .claude/settings.local.json
+.mcp.json
