@@ -40,3 +40,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# 도구 생성 데이터
+/shrimp_data/
+
+# 머신별 설정
+.claude/settings.local.json
