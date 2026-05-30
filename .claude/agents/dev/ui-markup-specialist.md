@@ -33,7 +33,7 @@ color: red
 
 ### 스타일링 접근법
 
-- Tailwind CSS v4 유틸리티 클래스만 사용
+- Tailwind CSS v3 유틸리티 클래스만 사용
 - Shadcn UI의 new-york 스타일 테마 적용
 - 테마 일관성을 위한 CSS 변수 활용
 - 모바일 우선 반응형 디자인 준수
