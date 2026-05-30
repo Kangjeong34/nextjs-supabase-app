@@ -1,7 +1,7 @@
 "use client";
 
-import { cn } from "@/lib/utils";
-import { createClient } from "@/lib/supabase/client";
+import { useState } from "react";
+
 import { Button } from "@/components/ui/button";
 import {
   Card,
@@ -12,14 +12,20 @@ import {
 } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { useState } from "react";
+import { createClient } from "@/lib/supabase/client";
+import { cn } from "@/lib/utils";
+
 import type { Profile, ProfileUpdate } from "@/types/supabase";
 
 interface ProfileFormProps extends React.ComponentPropsWithoutRef<"div"> {
   profile: Profile | null;
 }
 
-export function ProfileForm({ profile, className, ...props }: ProfileFormProps) {
+export function ProfileForm({
+  profile,
+  className,
+  ...props
+}: ProfileFormProps) {
   const [fullName, setFullName] = useState(profile?.full_name ?? "");
   const [username, setUsername] = useState(profile?.username ?? "");
   const [website, setWebsite] = useState(profile?.website ?? "");
@@ -120,9 +126,7 @@ export function ProfileForm({ profile, className, ...props }: ProfileFormProps) 
                   onChange={(e) => setBio(e.target.value)}
                 />
               </div>
-              {error && (
-                <p className="text-sm text-destructive">{error}</p>
-              )}
+              {error && <p className="text-sm text-destructive">{error}</p>}
               {success && (
                 <p className="text-sm text-green-600 dark:text-green-400">
                   프로필이 저장되었습니다.

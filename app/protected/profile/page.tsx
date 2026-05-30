@@ -1,6 +1,7 @@
 import { redirect } from "next/navigation";
-import { createClient } from "@/lib/supabase/server";
+
 import { ProfileForm } from "@/components/profile-form";
+import { createClient } from "@/lib/supabase/server";
 
 export default async function ProfilePage() {
   const supabase = await createClient();
@@ -17,9 +18,9 @@ export default async function ProfilePage() {
     .single();
 
   return (
-    <div className="flex-1 w-full flex flex-col gap-12">
+    <div className="flex w-full flex-1 flex-col gap-12">
       <div className="flex flex-col gap-2">
-        <h1 className="font-bold text-3xl">내 프로필</h1>
+        <h1 className="text-3xl font-bold">내 프로필</h1>
         <p className="text-sm text-muted-foreground">
           프로필 정보를 조회하고 수정합니다.
         </p>

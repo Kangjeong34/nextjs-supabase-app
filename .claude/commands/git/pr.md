@@ -1,16 +1,16 @@
 ---
-description: 'GitHub Pull Request를 생성하고 관리합니다'
+description: "GitHub Pull Request를 생성하고 관리합니다"
 allowed-tools:
   [
-    'Bash(gh pr:*)',
-    'Bash(gh api:*)',
-    'Bash(gh repo:*)',
-    'Bash(git push:*)',
-    'Bash(git status:*)',
-    'Bash(git log:*)',
-    'Bash(git diff:*)',
-    'Bash(git branch:*)',
-    'Bash(git fetch:*)',
+    "Bash(gh pr:*)",
+    "Bash(gh api:*)",
+    "Bash(gh repo:*)",
+    "Bash(git push:*)",
+    "Bash(git status:*)",
+    "Bash(git log:*)",
+    "Bash(git diff:*)",
+    "Bash(git branch:*)",
+    "Bash(git fetch:*)",
   ]
 ---
 
@@ -358,4 +358,5 @@ PR을 생성하시겠습니까? (y/N)
 - 메타데이터 수동 수정
 - 템플릿 재적용
 
-이 커맨드는 GitHub Pull Request 생성의 모든 과정을 자동화하면서도 팀의 워크플로우에 맞게 커스터마이징할 수 있습니다.
+이 커맨드는 GitHub Pull Request 생성의 모든 과정을 자동화하면서도 팀의 워크플로우에 맞게
+커스터마이징할 수 있습니다.

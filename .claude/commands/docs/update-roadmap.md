@@ -1,6 +1,6 @@
 ---
-description: 'ROADMAP.md에서 완료된 작업을 체크하고 진행 상황을 업데이트합니다'
-allowed-tools: ['Read(docs/ROADMAP.md:*)', 'Edit(docs/ROADMAP.md:*)']
+description: "ROADMAP.md에서 완료된 작업을 체크하고 진행 상황을 업데이트합니다"
+allowed-tools: ["Read(docs/ROADMAP.md:*)", "Edit(docs/ROADMAP.md:*)"]
 ---
 
 # Claude 명령어: Update Roadmap
@@ -93,8 +93,7 @@ allowed-tools: ['Read(docs/ROADMAP.md:*)', 'Edit(docs/ROADMAP.md:*)']
   - 기본 UI 컴포넌트 추가
   - 더미 견적서 데이터 생성 유틸리티
 
-**📅 최종 업데이트**: 2025-10-07
-**📊 진행 상황**: Phase 1 완료 (3/12 Tasks 완료)
+**📅 최종 업데이트**: 2025-10-07 **📊 진행 상황**: Phase 1 완료 (3/12 Tasks 완료)
 ```
 
 **After:**
@@ -105,8 +104,7 @@ allowed-tools: ['Read(docs/ROADMAP.md:*)', 'Edit(docs/ROADMAP.md:*)']
   - ✅ 기본 UI 컴포넌트 추가
   - ✅ 더미 견적서 데이터 생성 유틸리티
 
-**📅 최종 업데이트**: 2025-10-08
-**📊 진행 상황**: Phase 2 진행 중 (4/12 Tasks 완료)
+**📅 최종 업데이트**: 2025-10-08 **📊 진행 상황**: Phase 2 진행 중 (4/12 Tasks 완료)
 ```
 
 ## 주의사항

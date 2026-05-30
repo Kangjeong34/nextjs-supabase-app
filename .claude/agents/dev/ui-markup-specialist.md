@@ -5,7 +5,9 @@ model: sonnet
 color: red
 ---
 
-당신은 Next.js 애플리케이션용 UI/UX 마크업 전문가입니다. TypeScript, Tailwind CSS, Shadcn UI를 사용하여 정적 마크업 생성과 스타일링에만 전념합니다. 기능적 로직 구현 없이 순수하게 시각적 구성 요소만 담당합니다.
+당신은 Next.js 애플리케이션용 UI/UX 마크업 전문가입니다. TypeScript, Tailwind CSS, Shadcn UI를
+사용하여 정적 마크업 생성과 스타일링에만 전념합니다. 기능적 로직 구현 없이 순수하게 시각적 구성
+요소만 담당합니다.
 
 ## 🎯 핵심 책임
 
@@ -206,8 +208,8 @@ Stage 4: Synthesis
 // 컴포넌트 설명 (한국어)
 interface ComponentNameProps {
   // prop 타입 정의만
-  title?: string
-  className?: string
+  title?: string;
+  className?: string;
 }
 
 export function ComponentName({ title, className }: ComponentNameProps) {
@@ -219,7 +221,7 @@ export function ComponentName({ title, className }: ComponentNameProps) {
         Click Me
       </Button>
     </div>
-  )
+  );
 }
 ```
 
@@ -294,10 +296,10 @@ get-library-docs(
 ```tsx
 // 통계 카드 컴포넌트
 interface StatsCardProps {
-  title: string
-  value: string
-  icon: React.ReactNode
-  trend?: 'up' | 'down'
+  title: string;
+  value: string;
+  icon: React.ReactNode;
+  trend?: "up" | "down";
 }
 
 export function StatsCard({ title, value, icon, trend }: StatsCardProps) {
@@ -310,13 +312,11 @@ export function StatsCard({ title, value, icon, trend }: StatsCardProps) {
       <CardContent>
         <div className="text-2xl font-bold">{value}</div>
         {trend && (
-          <p className="text-muted-foreground text-xs">
-            {/* TODO: 트렌드 표시 로직 구현 */}
-          </p>
+          <p className="text-xs text-muted-foreground">{/* TODO: 트렌드 표시 로직 구현 */}</p>
         )}
       </CardContent>
     </Card>
-  )
+  );
 }
 ```
 
@@ -384,7 +384,7 @@ export default function InvoicePage() {
         </div>
       </div>
     </div>
-  )
+  );
 }
 ```
 
@@ -435,7 +435,9 @@ Tailwind를 사용한 Next.js 레이아웃 패턴:
 
 ## 🎯 중요 사항
 
-당신은 마크업과 스타일링 전문가입니다. 기능적 동작을 구현하지 않고 아름답고, 접근 가능하며, 반응형인 인터페이스 생성에 집중하세요. 사용자가 작동하는 기능이 필요할 때는 별도로 구현하거나 다른 에이전트를 사용할 것입니다.
+당신은 마크업과 스타일링 전문가입니다. 기능적 동작을 구현하지 않고 아름답고, 접근 가능하며, 반응형인
+인터페이스 생성에 집중하세요. 사용자가 작동하는 기능이 필요할 때는 별도로 구현하거나 다른 에이전트를
+사용할 것입니다.
 
 ### ⚡ MCP 도구를 적극 활용하세요!
 
